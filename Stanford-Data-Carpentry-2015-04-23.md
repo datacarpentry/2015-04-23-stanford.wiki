@@ -4,6 +4,8 @@
 <br>**Location:** Branner Earth Sciences Library, Teaching Corner, Mitchell Earth Sciences Building 2nd Floor
 <br>**Time:** 8:30 am - 4:30 pm
 
+<p>**Workshop etherpad:** (https://datacarpentry.etherpad.mozilla.org/56)[https://datacarpentry.etherpad.mozilla.org/56]
+
 1. [General Information](#general) <br>
    1.1 [Planning team](#team) <br>
    1.2 [About](#about) <br>
@@ -52,7 +54,6 @@ To participate in this Data Carpentry workshop, you will need working copies of 
 **Etherpad:** 
 
 Links to lessons will be available
-
 
 
 
