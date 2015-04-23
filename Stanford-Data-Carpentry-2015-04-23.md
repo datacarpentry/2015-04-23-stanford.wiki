@@ -59,11 +59,10 @@ To participate in this Data Carpentry workshop, you will need working copies of 
     - [OpenRefine Lesson data](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/OpenRefine-ecology/Portal_rodents_19772002_scinameUUIDs.csv) - click on 'View Raw' and the data will download
     - [OpenRefine lessons](https://github.com/datacarpentry/OpenRefine-ecology/blob/gh-pages/00-starting-with-OpenRefine.md)
 - R lessons
-    - [Lesson data]
+    - [Lesson data](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/excel-ecology/data/biology/surveys.csv)
     - [R lessons](http://datacarpentry.github.io/2015-04-23-stanford/R-ecology/)
 - SQL
     - [SQL Lesson data](http://files.figshare.com/1919743/portal_mammals.sqlite)
     - [SQL Lesson](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md)
-
 
 
