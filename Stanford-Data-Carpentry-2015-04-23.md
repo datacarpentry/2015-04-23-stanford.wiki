@@ -50,9 +50,6 @@ To participate in this Data Carpentry workshop, you will need working copies of 
 
 **Workshop Location:** Branner Earth Sciences Library, Teaching Corner, Mitchell Earth Sciences Building 2nd Floor
 
-## <a name="materials"></a>Workshop materials
-**Etherpad:** 
-
 ## <a name="materials"></a>Workshop Materials 
 
 - [Data organization in spreadsheets](http://datacarpentry.github.io/2015-04-23-stanford/excel-ecology/)
