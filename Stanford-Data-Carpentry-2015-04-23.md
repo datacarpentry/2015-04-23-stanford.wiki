@@ -53,10 +53,11 @@ To participate in this Data Carpentry workshop, you will need working copies of 
 ## <a name="materials"></a>Workshop materials
 **Etherpad:** 
 
-Links to lessons will be available
+## <a name="materials"></a>Workshop Materials 
 
-
-
+- [Data organization in spreadsheets](http://datacarpentry.github.io/2015-04-23-stanford/excel-ecology/)
+- [OpenRefine for data cleaning](https://github.com/datacarpentry/OpenRefine-ecology/blob/gh-pages/00-starting-with-OpenRefine.md)
+- [SQL](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md)
 
 
 
