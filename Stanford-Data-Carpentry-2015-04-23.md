@@ -61,8 +61,8 @@ To participate in this Data Carpentry workshop, you will need working copies of 
 - R lessons
     - [Lesson data](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/excel-ecology/data/biology/surveys.csv)
     - [R lessons](http://datacarpentry.github.io/2015-04-23-stanford/R-ecology/)
+    - [R ggplot lesson](https://github.com/datacarpentry/R-ggplot2-ecology/blob/gh-pages/00-intro.Rmd)
 - SQL
     - [SQL Lesson data](http://files.figshare.com/1919743/portal_mammals.sqlite)
     - [SQL Lesson](https://github.com/datacarpentry/2015-04-23-stanford/blob/gh-pages/sql-ecology/sql.md)
-
 
